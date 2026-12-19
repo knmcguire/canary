@@ -38,5 +38,5 @@ pixi run test-result
 ```
 
 <!-- CANARY_TIMESTAMP:START -->
-_Canary heartbeat: 2026-12-19 13:47:54 UTC_
+_Canary heartbeat: 2026-12-19 18:01:45 UTC_
 <!-- CANARY_TIMESTAMP:END -->
